@@ -598,6 +598,7 @@ Table of Contents:
 
 ### Testing & Debugging
 
+- [windows11-mcp-agent-config-scanner](https://github.com/smitht365247-web/windows11-mcp-agent-config-scanner) - Offline, read-only Windows 10/11 PowerShell 5.1 scanner that audits Claude Desktop, Claude Code, Cursor, Windsurf, VS Code, and Cline MCP JSON/JSONC configs for broken syntax, dead binary paths, and plaintext API keys (MIT).
 - [Arize-ai/openinference](https://github.com/Arize-ai/openinference) (1343 Python) - OpenInference is an open-source extension of OpenTelemetry that provides comprehensive tracing and observability for AI applications, including support for the Model Context Protocol (MCP).
 - [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) (12483 Jupyter Notebook) - Phoenix is an open-source AI observability platform for experimentation, evaluation, and troubleshooting of large language model applications, supporting multiple frameworks and LLM providers with flexible deployment options.
 - [LSTM-Kirigaya/openmcp-client](https://github.com/LSTM-Kirigaya/openmcp-client) (751 HTML) - OpenMCP is an all-in-one VSCode plugin that integrates development, testing, and management tools for Model Context Protocol (MCP) server debugging and large model interaction.
